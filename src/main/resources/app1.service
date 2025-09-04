@@ -1,0 +1,12 @@
+[Unit]
+Description=samsunggalaxyfold7partsstore
+After=syslog.target
+
+[Service]
+User=root
+Restart=always
+RestartSec=30s
+ExecStart=/usr/bin/java -jar /var/samsunggalaxyfold7partsstore/samsunggalaxyfold7partsstore-0.0.1-SNAPSHOT.jar SuccessExitStatus=143
+
+[Install]
+WantedBy=multi-user.target
